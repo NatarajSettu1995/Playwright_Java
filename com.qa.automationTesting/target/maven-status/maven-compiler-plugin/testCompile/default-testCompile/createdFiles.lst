@@ -1,0 +1,3 @@
+com\qa\automationTesting\baseTest\BaseTest.class
+com\qa\automationTesting\test\Home_Test.class
+com\qa\automationTesting\test\Registered_Test.class
